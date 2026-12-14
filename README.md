@@ -11,7 +11,9 @@ belajarpas/
 ├── index.html   # struktur 4 layar: landing, kuis, form, hasil
 ├── style.css    # tampilan responsif (HP dan desktop)
 ├── script.js    # data soal, skor, validasi form, hasil
-└── README.md
+├── README.md
+├── package.json
+└── belajar.png
 ```
 
 ## Menjalankan
