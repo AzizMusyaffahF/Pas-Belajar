@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BelajarPas - Kuis Gaya Belajar</title>
+  <link rel="icon" type="image/png" href="belajar.png">
+  <meta name="description" content="Kuis singkat 8 pertanyaan untuk siswa SMA dan mahasiswa: cari tahu gaya belajarmu dan dapat 3 tips yang pas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+    <!-- 1. Landing -->
+    <section id="landing" class="screen active" aria-labelledby="judul">
+      <p class="brand">BelajarPas</p>
+      <h1 id="judul">Belajar lebih cepat dimulai dari tahu caramu sendiri.</h1>
+      <p class="lead">Jawab 8 pertanyaan singkat (sekitar 2 menit) dan temukan apakah kamu pembelajar visual, auditori, atau kinestetik, lengkap dengan 3 tips yang bisa langsung dipakai untuk sekolah atau kuliah.</p>
+      <ul class="manfaat">
+        <li>Tahu cara belajar yang paling cocok buatmu</li>
+        <li>Tips praktis untuk catatan, hafalan, dan persiapan ujian</li>
+        <li>Tanpa login, jawabanmu tidak disimpan di server</li>
+      </ul>
+      <button id="btn-mulai" class="btn">Mulai Kuis</button>
+    </section>
+
+    <!-- 2. Kuis -->
+    <section id="kuis" class="screen" aria-live="polite">
+      <div class="progress-wrap">
+        <span id="progress-teks">Soal 1 dari 8</span>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="1">
+          <div id="progress-bar"></div>
+        </div>
+      </div>
+      <h2 id="soal-teks"></h2>
+      <div id="opsi" class="opsi"></div>
+      <button id="btn-kembali" class="btn-teks">Kembali ke soal sebelumnya</button>
+    </section>
+
+    <!-- 3. Form Nama & Email (dummy) -->
+    <section id="form" class="screen" aria-labelledby="judul-form">
+      <h2 id="judul-form">Satu langkah lagi</h2>
+      <p class="lead">Isi nama dan email untuk melihat hasilmu. Data ini hanya simulasi dan tidak dikirim ke mana pun.</p>
+      <form id="form-data" novalidate>
+        <label for="nama">Nama</label>
+        <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Contoh: Aziz" required>
+        <p class="error" id="err-nama" role="alert"></p>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
+        <p class="error" id="err-email" role="alert"></p>
+
+        <button type="submit" class="btn">Lihat Hasil</button>
+      </form>
+    </section>
+
+    <!-- 4. Hasil -->
+    <section id="hasil" class="screen" aria-live="polite">
+      <p class="brand" id="sapaan"></p>
+      <h2 id="hasil-judul"></h2>
+      <p class="lead" id="hasil-deskripsi"></p>
+      <p class="catatan" id="hasil-seri" hidden></p>
+
+      <h3>Ringkasan skor</h3>
+      <div id="skor" class="skor"></div>
+
+      <h3>3 tips belajar untukmu</h3>
+      <ol id="tips" class="tips"></ol>
+
+      <button id="btn-ulang" class="btn">Ulangi Kuis</button>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
